@@ -1,0 +1,72 @@
+[
+    {
+        "id": 1,
+        "first_name": "Ashly",
+        "last_name": "Doodney",
+        "email": "adoodney0@theatlantic.com",
+        "gender": "Female"
+    },
+    {
+        "id": 2,
+        "first_name": "Carree",
+        "last_name": "Luna",
+        "email": "cluna1@merriam-webster.com",
+        "gender": "Genderqueer"
+    },
+    {
+        "id": 4,
+        "first_name": "Tessy",
+        "last_name": "Iacovaccio",
+        "email": "tiacovaccio3@tripadvisor.com",
+        "gender": "Female"
+    },
+    {
+        "id": 5,
+        "first_name": "Bobinette",
+        "last_name": "Atwood",
+        "email": "batwood4@senate.gov",
+        "gender": "Female"
+    },
+    {
+        "id": 6,
+        "first_name": "Miles",
+        "last_name": "Canadine",
+        "email": "mcanadine5@mashable.com",
+        "gender": "Male"
+    },
+    {
+        "id": 7,
+        "first_name": "Linn",
+        "last_name": "Muzzlewhite",
+        "email": "lmuzzlewhite6@pagesperso-orange.fr",
+        "gender": "Male"
+    },
+    {
+        "id": 8,
+        "first_name": "Garv",
+        "last_name": "Lapthorne",
+        "email": "glapthorne7@cargocollective.com",
+        "gender": "Male"
+    },
+    {
+        "id": 9,
+        "first_name": "Dannie",
+        "last_name": "Runciman",
+        "email": "drunciman8@howstuffworks.com",
+        "gender": "Male"
+    },
+    {
+        "id": 10,
+        "first_name": "Iorgos",
+        "last_name": "Sowrah",
+        "email": "isowrah9@slashdot.org",
+        "gender": "Male"
+    },
+    {
+        "id": 12,
+        "first_name": "Iorgos",
+        "last_name": "Sowrah",
+        "email": "ih9@slashdot.org",
+        "gender": "Male"
+    }
+]
